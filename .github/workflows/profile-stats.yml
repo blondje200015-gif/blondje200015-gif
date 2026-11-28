@@ -8,6 +8,7 @@ on:
     paths:
       - '.github/workflows/profile-stats.yml'
       - 'scripts/refresh-profile.mjs'
+      - 'data/private-language-totals.json'
 permissions:
   contents: write
 concurrency:
@@ -19,17 +20,18 @@ jobs:
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
-      - name: Test public-only aggregation
+      - name: Test combined language aggregation
         run: node scripts/refresh-profile.mjs --test
-      - name: Generate dashboard from GitHub public API
+      - name: Generate combined language dashboard
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_READ_TOKEN: ${{ secrets.PROFILE_READ_TOKEN }}
         run: node scripts/refresh-profile.mjs
       - name: Commit changed dashboard
         run: |
-          git diff --quiet -- assets/public-stats.svg && exit 0
+          git diff --quiet -- assets/public-stats.svg data/private-language-totals.json && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/public-stats.svg
-          git commit -m "Refresh public profile telemetry"
+          git add assets/public-stats.svg data/private-language-totals.json
+          git commit -m "Refresh combined language distribution"
           git push

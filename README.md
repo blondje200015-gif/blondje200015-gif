@@ -15,18 +15,17 @@ Independent developer working at the intersection of **WordPress & WooCommerce e
 
 ## `> github --telemetry`
 
-<p align="center"><img src="./assets/public-stats.svg" alt="Public repository telemetry" width="100%"></p>
+<p align="center"><img src="./assets/public-stats.svg" alt="Combined language distribution — public and private repositories, including forks" width="100%"></p>
 
 <p align="center">
-  <img alt="GitHub stats" width="48%" src="https://github-readme-stats.vercel.app/api?username=blondje200015-gif&show_icons=true&title_color=FF4FB8&icon_color=39FF88&text_color=E6EDF3&bg_color=080B12&border_color=263044&border_radius=12">
-  <img alt="Top languages" width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=blondje200015-gif&layout=compact&title_color=FF4FB8&text_color=E6EDF3&bg_color=080B12&border_color=263044&border_radius=12">
+  <img alt="GitHub stats" width="66%" src="https://github-readme-stats.vercel.app/api?username=blondje200015-gif&show_icons=true&title_color=FF4FB8&icon_color=39FF88&text_color=E6EDF3&bg_color=080B12&border_color=263044&border_radius=12">
 </p>
 
 <p align="center"><img alt="GitHub contribution streak" width="100%" src="https://streak-stats.demolab.com?user=blondje200015-gif&background=080B12&border=263044&stroke=263044&ring=FF4FB8&fire=FF4FB8&currStreakNum=39FF88&currStreakLabel=FF4FB8&sideNums=E6EDF3&sideLabels=E6EDF3&dates=AAB4C2&border_radius=12"></p>
 
 <p align="center"><img alt="GitHub activity trophies" src="https://github-profile-trophy.vercel.app/?username=blondje200015-gif&theme=radical&column=6&row=1&margin-w=8&margin-h=8&no-frame=true"></p>
 
-<sub>Repository telemetry is refreshed daily from public GitHub API data. Forks are counted separately. Language distribution is measured by bytes, not proficiency or authorship. Contribution cards and trophies are provided by third-party public services and may be cached or temporarily unavailable.</sub>
+<sub>Language distribution includes accessible personal public and private repositories and forks; the profile repository is excluded. Percentages represent GitHub language bytes, not authorship or proficiency. Public data refreshes daily; the aggregate private snapshot date appears in the chart. No private repository names or code are published. Contribution cards and trophies may be cached by their public providers.</sub>
 
 ## `> stack --list`
 
