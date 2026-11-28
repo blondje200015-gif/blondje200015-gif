@@ -21,11 +21,11 @@ Independent developer working at the intersection of **WordPress & WooCommerce e
   <img alt="GitHub stats" width="66%" src="https://github-readme-stats.vercel.app/api?username=blondje200015-gif&show_icons=true&title_color=FF4FB8&icon_color=39FF88&text_color=E6EDF3&bg_color=080B12&border_color=263044&border_radius=12">
 </p>
 
-<p align="center"><img alt="GitHub contribution streak" width="100%" src="https://streak-stats.demolab.com?user=blondje200015-gif&background=080B12&border=263044&stroke=263044&ring=FF4FB8&fire=FF4FB8&currStreakNum=39FF88&currStreakLabel=FF4FB8&sideNums=E6EDF3&sideLabels=E6EDF3&dates=AAB4C2&border_radius=12"></p>
+<p align="center"><img alt="Official GitHub contribution activity and streak, dated snapshot" width="100%" src="./assets/contribution-streak.svg"></p>
 
 <p align="center"><img alt="GitHub activity trophies" src="https://github-profile-trophy.vercel.app/?username=blondje200015-gif&theme=radical&column=6&row=1&margin-w=8&margin-h=8&no-frame=true"></p>
 
-<sub>Language distribution includes accessible personal public and private repositories and forks; the profile repository is excluded. Percentages represent GitHub language bytes, not authorship or proficiency. Public data refreshes daily; the aggregate private snapshot date appears in the chart. No private repository names or code are published. Contribution cards and trophies may be cached by their public providers.</sub>
+<sub>Language distribution includes accessible personal public and private repositories and forks; the profile repository is excluded. Percentages represent GitHub language bytes, not authorship or proficiency. Public data refreshes daily; the aggregate private snapshot date appears in the chart. No private repository names or code are published. The contribution streak uses the authenticated GitHub contribution calendar, with its measurement date shown on the card. The external summary and trophies may be cached by their providers.</sub>
 
 ## `> stack --list`
 
