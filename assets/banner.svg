@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="245" viewBox="0 0 960 245" role="img" aria-labelledby="title desc">
+<title id="title">blondje200015-gif | build, secure, automate</title><desc id="desc">Dark terminal header with pink and green accents</desc>
+<defs><linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FF4FB8"/><stop offset="1" stop-color="#39FF88"/></linearGradient><pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#263044" stroke-opacity=".32"/></pattern></defs>
+<rect x="1" y="1" width="958" height="243" rx="18" fill="#080B12" stroke="url(#edge)" stroke-width="2"/><rect x="2" y="2" width="956" height="241" rx="17" fill="url(#grid)"/>
+<path d="M2 44H958" stroke="#263044"/><circle cx="25" cy="22" r="5" fill="#FF4FB8"/><circle cx="43" cy="22" r="5" fill="#E6EDF3" opacity=".7"/><circle cx="61" cy="22" r="5" fill="#39FF88"/><text x="82" y="26" font-family="monospace" font-size="12" fill="#8B949E">~/profile — terminal</text>
+<text x="38" y="86" font-family="monospace" font-size="15" fill="#39FF88">$ whoami</text><text x="36" y="135" font-family="monospace" font-size="37" font-weight="700" fill="#FF4FB8">blondje200015-gif</text><text x="38" y="166" font-family="monospace" font-size="16" fill="#E6EDF3">BUILD  /  SECURE  /  AUTOMATE</text><text x="38" y="208" font-family="monospace" font-size="13" fill="#39FF88">[+] WORDPRESS   [+] CYBERSECURITY   [+] AI ENGINEERING</text>
+<g transform="translate(787 75)" stroke="url(#edge)" stroke-width="2.5" fill="none"><path d="M55 0L108 20V60C108 91 84 111 55 126C26 111 2 91 2 60V20Z"/><path d="M43 45L26 62L43 79M67 45L84 62L67 79M63 37L47 87"/><circle cx="55" cy="62" r="48" stroke-opacity=".25"/></g>
+</svg>
